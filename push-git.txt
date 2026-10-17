@@ -1,6 +1,6 @@
 đẩy code lên git
 
-cac cau lenh de co the dung git 
+cac cau lenh de co the đẩy code len git
 1 git status
 2 git add .
 3 git commit -m " note lại để biết thay đổi gì "
