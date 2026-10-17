@@ -1,1 +1,8 @@
 đẩy code lên git
+
+cac cau lenh de co the dung git 
+1 git status
+2 git add .
+3 git commit -m " note lại để biết thay đổi gì "
+4 git push origin main
+
